@@ -1,0 +1,13 @@
+# Mengabaikan brankas rahasia
+.env
+
+# Mengabaikan database lokal
+db.sqlite3
+
+# Mengabaikan folder environment
+env/
+
+# Mengabaikan file sampah sistem Python
+__pycache__/
+
+index.html
